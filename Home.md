@@ -1,5 +1,8 @@
 Welcome to the tlslookieloo wiki!
 
-# Table of contents
-* [Roadmap](Roadmap)
-* [Dev notes](Dev-notes)
+# Documentation
+* [User's Guide](User-Guide.md)
+
+# For developers
+* [Roadmap](Roadmap.md)
+* [Dev notes](Dev-notes.md)
