@@ -43,6 +43,7 @@ These keys are the minimum required to define a target. The following are option
   * clientauthkey = Path to the client authentication private key, if not in "clientcertauth".
   * clienauthca = Path to the acceptable client authentication CA (or chain).
   * timeout = Number in seconds to wait for a message from either client or server. If it's not set the target will wait 5 seconds.
+  * servercachainfile = Path to the PEM file containing the CA certificate chain of "clientcert".
 
 Below is an example of a targets definition containing 2 applications that are running on the same host.
 
@@ -64,7 +65,7 @@ Below is an example of a targets definition containing 2 applications that are r
   recordfile: "app2.msgs"
 ```
 
-In this example the target designated micro-one will have the client connect to tlslookieloo on port 9988 using the test_certs/cert.pem and test_certs/key.pem server key-pair. The server-side is listening in server:8908. Messages are to be recorded in app1.msgs. Micro-2 will have the client connect to tlslookieloo on port 9087 using the test_certs/certapp2.pem and test_certs/keyapp2.pem server key-pair. The server-side is listening in server:9087. Messages are to be recorded in app2.msgs.
+In this example the target designated micro-one will have the client connect to tlslookieloo on port 9988 using the test\_certs/cert.pem and test\_certs/key.pem server key-pair. The server-side is listening in server:8908. Messages are to be recorded in app1.msgs. Micro-2 will have the client connect to tlslookieloo on port 9087 using the test\_certs/certapp2.pem and test\_certs/keyapp2.pem server key-pair. The server-side is listening in server:9087. Messages are to be recorded in app2.msgs.
 
 ## TLS client authentication handling
 
