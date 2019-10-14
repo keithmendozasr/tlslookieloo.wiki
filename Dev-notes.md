@@ -8,7 +8,7 @@ Use --leak-check=full --undef-value-errors=no. --leak-check=full for obvious rea
 ## Running clang-tidy
 Use the following options to run clang-tidy
 ```
--checks=-\*,cppcoreguidelines-\*,-cppcoreguidelines-pro-bounds-pointer-arithmetic -header-filter=./tlslookieloo/include/*
+-checks=-\*,cppcoreguidelines-\*,-cppcoreguidelines-pro-bounds-pointer-arithmetic,-cppcoreguidelines-avoid-goto -header-filter=./tlslookieloo/include/*
 ```
 
 ## Signing commits
