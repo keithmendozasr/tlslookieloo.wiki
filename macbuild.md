@@ -1,6 +1,6 @@
 # Building for Mac OS
 
-Below are instructions to build on macOS. Please see the component list for version used
+Below are instructions to build on macOS.
 
 ## Build tools
 *  CMake 3.15.2
